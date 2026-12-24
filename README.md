@@ -8,6 +8,16 @@ Parti do código apresentado nas aulas e o personalizei com os meus projetos, um
 
 ---
 
+## 📖 Como visualizar o projeto?
+
+👉 [Clique aqui para acessar o portfólio](https://valdirneto34.github.io/Projeto-Portfolio/)
+
+<p align="center">
+    <img src="imagens/screenshots/troca-de-tema.gif" width="700" alt="Animação do portfólio: o tema muda de claro para escuro, a página rola até os projetos e o tema claro volta">
+</p>
+
+---
+
 ## 🚀 Tecnologias e Conceitos Aplicados
 
 O projeto usa **HTML5, CSS3 e JavaScript puros**, sem frameworks. Os principais destaques são:
@@ -46,12 +56,6 @@ O projeto usa **HTML5, CSS3 e JavaScript puros**, sem frameworks. Os principais 
 * `estilos/style.css`: Variáveis de cor, temas, layout, transições e media query.
 * `scripts/script.js`: Alternância e persistência do tema e rolagem suave do menu.
 * `imagens/`: Foto de perfil, imagens dos projetos e screenshots.
-
----
-
-## 📖 Como visualizar o projeto?
-
-👉 [Clique aqui para acessar o portfólio](https://valdirneto34.github.io/Projeto-Portfolio/)
 
 ---
 
